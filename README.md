@@ -2,17 +2,6 @@
 
 A desktop tour booking application developed in C# with Windows Forms (.NET 8) and Microsoft SQL Server. Customers register, compare travel group offers for a destination, book a tour and pay directly from the Payment page. Admins manage customers, bookings, payments, destinations and reviews. The Super Admin manages Admin accounts and monitors profit and loss with agency commission.
 
-**Course:** CSC 2210 Object Oriented Programming 2  
-**Section:** L  
-**Supervised by:** Dr. Md. Iftekharul Mobin
-
-## Group Members
-
-| Serial | Name | Student ID |
-| --- | --- | --- |
-| 01 | Pritom Chanda Amit | 25-62973-2 |
-| 02 | Misbah Uddin Ahmed | 25-61769-1 |
-| 03 | Sanjida Akter | 24-57429-2 |
 
 ## Features
 
