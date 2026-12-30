@@ -1,0 +1,261 @@
+using System;
+using System.ComponentModel;
+using System.Drawing;
+using System.Windows.Forms;
+using TourismManagementSystem.UI;
+
+namespace TourismManagementSystem.Forms
+{
+    partial class BookingConfirmedForm
+    {
+        private IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+                components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.pnlHeader = new Panel();
+            this.lblHeaderTitle = new Label();
+            this.lblSubtitle = new Label();
+            this.SuspendLayout();
+
+            this.pnlHeader.BackColor = Color.FromArgb(10, 35, 75);
+            this.pnlHeader.Controls.Add(this.lblSubtitle);
+            this.lblSubtitle.Click += new System.EventHandler(this.lblSubtitle_Click);
+            this.pnlHeader.Controls.Add(this.lblHeaderTitle);
+            this.lblHeaderTitle.Click += new System.EventHandler(this.lblHeaderTitle_Click);
+            this.pnlHeader.Location = new Point(0, 0);
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.Size = new Size(1120, 72);
+
+            this.lblHeaderTitle.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            this.lblHeaderTitle.ForeColor = Color.White;
+            this.lblHeaderTitle.Location = new Point(0, 5);
+            this.lblHeaderTitle.Name = "lblHeaderTitle";
+            this.lblHeaderTitle.Size = new Size(1120, 36);
+            this.lblHeaderTitle.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblHeaderTitle.Text = "Booking Confirmed";
+
+            this.lblSubtitle.Font = new Font("Segoe UI", 10.5F, FontStyle.Italic);
+            this.lblSubtitle.ForeColor = Color.FromArgb(220, 245, 245);
+            this.lblSubtitle.Location = new Point(0, 43);
+            this.lblSubtitle.Name = "lblSubtitle";
+            this.lblSubtitle.Size = new Size(1120, 22);
+            this.lblSubtitle.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblSubtitle.Text = "Tourism Management System";
+            this.lblConfirmed = new Label();
+            this.lblConfirmed.AutoSize = true;
+            this.lblConfirmed.Font = new Font("Segoe UI", 15F, FontStyle.Bold);
+            this.lblConfirmed.ForeColor = Color.FromArgb(0, 105, 120);
+            this.lblConfirmed.Location = new Point(180, 158);
+            this.lblConfirmed.Name = "lblConfirmed";
+            this.lblConfirmed.Text = "Payment Done";
+            this.Controls.Add(this.lblConfirmed);
+            this.lblConfirmed.Click += new System.EventHandler(this.lblConfirmed_Click);
+            this.lblDetails = new Label();
+            this.lblDetails.BackColor = Color.FromArgb(255, 248, 225);
+            this.lblDetails.BorderStyle = BorderStyle.FixedSingle;
+            this.lblDetails.Font = new Font("Segoe UI", 11F);
+            this.lblDetails.ForeColor = Color.FromArgb(92, 72, 20);
+            this.lblDetails.Location = new Point(180, 205);
+            this.lblDetails.Name = "lblDetails";
+            this.lblDetails.Padding = new Padding(9);
+            this.lblDetails.Size = new Size(760, 150);
+            this.lblDetails.Text = "Booking Details";
+            this.Controls.Add(this.lblDetails);
+            this.lblDetails.Click += new System.EventHandler(this.lblDetails_Click);
+            this.lblReview = new Label();
+            this.lblReview.AutoSize = true;
+            this.lblReview.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.lblReview.ForeColor = Color.FromArgb(0, 105, 120);
+            this.lblReview.Location = new Point(180, 385);
+            this.lblReview.Name = "lblReview";
+            this.lblReview.Text = "Write Review";
+            this.Controls.Add(this.lblReview);
+            this.lblReview.Click += new System.EventHandler(this.lblReview_Click);
+            this.lblRating = new Label();
+            this.lblRating.AutoSize = true;
+            this.lblRating.Font = new Font("Segoe UI", 12F);
+            this.lblRating.ForeColor = Color.FromArgb(33, 47, 61);
+            this.lblRating.Location = new Point(180, 430);
+            this.lblRating.Name = "lblRating";
+            this.lblRating.Text = "Rating";
+            this.Controls.Add(this.lblRating);
+            this.lblRating.Click += new System.EventHandler(this.lblRating_Click);
+            this.cmbRating = new ComboBox();
+            this.cmbRating.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbRating.FlatStyle = FlatStyle.Flat;
+            this.cmbRating.Font = new Font("Segoe UI", 12F);
+            this.cmbRating.Location = new Point(180, 465);
+            this.cmbRating.Name = "cmbRating";
+            this.cmbRating.Size = new Size(260, 44);
+            this.Controls.Add(this.cmbRating);
+            this.cmbRating.SelectedIndexChanged += new System.EventHandler(this.cmbRating_SelectedIndexChanged);
+            this.txtReview = new TextBox();
+            this.txtReview.BorderStyle = BorderStyle.FixedSingle;
+            this.txtReview.Font = new Font("Segoe UI", 12F);
+            this.txtReview.Location = new Point(180, 535);
+            this.txtReview.Name = "txtReview";
+            this.txtReview.Size = new Size(760, 90);
+            this.Controls.Add(this.txtReview);
+            this.txtReview.TextChanged += new System.EventHandler(this.txtReview_TextChanged);
+            this.txtReview.Multiline = true;
+            this.txtReview.Height = 80;
+            this.btnReview = new Button();
+            this.btnReview.BackColor = Color.FromArgb(0, 150, 110);
+            this.btnReview.Cursor = Cursors.Hand;
+            this.btnReview.FlatStyle = FlatStyle.Flat;
+            this.btnReview.FlatAppearance.BorderColor = Color.FromArgb(0, 122, 90);
+            this.btnReview.FlatAppearance.BorderSize = 1;
+            this.btnReview.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.btnReview.ForeColor = Color.White;
+            this.btnReview.Location = new Point(180, 655);
+            this.btnReview.Name = "btnReview";
+            this.btnReview.Size = new Size(340, 52);
+            this.btnReview.Text = "Submit Review";
+            this.Controls.Add(this.btnReview);
+            this.btnReview.Click += new System.EventHandler(this.btnReview_Click);
+            this.btnBack = new Button();
+            this.btnBack.BackColor = Color.White;
+            this.btnBack.Cursor = Cursors.Hand;
+            this.btnBack.FlatStyle = FlatStyle.Flat;
+            this.btnBack.FlatAppearance.BorderColor = Color.FromArgb(10, 35, 75);
+            this.btnBack.FlatAppearance.BorderSize = 2;
+            this.btnBack.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.btnBack.ForeColor = Color.FromArgb(10, 35, 75);
+            this.btnBack.Location = new Point(16, 13);
+            this.btnBack.Name = "btnBack";
+            this.btnBack.Size = new Size(132, 46);
+            this.btnBack.Text = "\u2190 Back";
+            this.Controls.Add(this.btnBack);
+            this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
+            this.btnProfile = new Button();
+            this.btnProfile.BackColor = Color.White;
+            this.btnProfile.Cursor = Cursors.Hand;
+            this.btnProfile.FlatStyle = FlatStyle.Flat;
+            this.btnProfile.FlatAppearance.BorderColor = Color.FromArgb(10, 35, 75);
+            this.btnProfile.FlatAppearance.BorderSize = 2;
+            this.btnProfile.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.btnProfile.ForeColor = Color.FromArgb(10, 35, 75);
+            this.btnProfile.Location = new Point(66, 84);
+            this.btnProfile.Name = "btnProfile";
+            this.btnProfile.Size = new Size(188, 46);
+            this.btnProfile.Text = "Profile";
+            this.Controls.Add(this.btnProfile);
+            this.btnProfile.Click += new System.EventHandler(this.btnProfile_Click);
+            this.btnHome = new Button();
+            this.btnHome.BackColor = Color.FromArgb(10, 35, 75);
+            this.btnHome.Cursor = Cursors.Hand;
+            this.btnHome.FlatStyle = FlatStyle.Flat;
+            this.btnHome.FlatAppearance.BorderColor = Color.FromArgb(10, 35, 75);
+            this.btnHome.FlatAppearance.BorderSize = 2;
+            this.btnHome.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.btnHome.ForeColor = Color.White;
+            this.btnHome.Location = new Point(266, 84);
+            this.btnHome.Name = "btnHome";
+            this.btnHome.Size = new Size(188, 46);
+            this.btnHome.Text = "Home";
+            this.Controls.Add(this.btnHome);
+            this.btnHome.Click += new System.EventHandler(this.btnHome_Click);
+            this.btnBooking = new Button();
+            this.btnBooking.BackColor = Color.White;
+            this.btnBooking.Cursor = Cursors.Hand;
+            this.btnBooking.FlatStyle = FlatStyle.Flat;
+            this.btnBooking.FlatAppearance.BorderColor = Color.FromArgb(10, 35, 75);
+            this.btnBooking.FlatAppearance.BorderSize = 2;
+            this.btnBooking.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.btnBooking.ForeColor = Color.FromArgb(10, 35, 75);
+            this.btnBooking.Location = new Point(466, 84);
+            this.btnBooking.Name = "btnBooking";
+            this.btnBooking.Size = new Size(188, 46);
+            this.btnBooking.Text = "Booking";
+            this.Controls.Add(this.btnBooking);
+            this.btnBooking.Click += new System.EventHandler(this.btnBooking_Click);
+            this.btnSupportChat = new Button();
+            this.btnSupportChat.BackColor = Color.White;
+            this.btnSupportChat.Cursor = Cursors.Hand;
+            this.btnSupportChat.FlatStyle = FlatStyle.Flat;
+            this.btnSupportChat.FlatAppearance.BorderColor = Color.FromArgb(10, 35, 75);
+            this.btnSupportChat.FlatAppearance.BorderSize = 2;
+            this.btnSupportChat.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.btnSupportChat.ForeColor = Color.FromArgb(10, 35, 75);
+            this.btnSupportChat.Location = new Point(666, 84);
+            this.btnSupportChat.Name = "btnSupportChat";
+            this.btnSupportChat.Size = new Size(188, 46);
+            this.btnSupportChat.Text = "Support Chat";
+            this.Controls.Add(this.btnSupportChat);
+            this.btnSupportChat.Click += new System.EventHandler(this.btnSupportChat_Click);
+            this.btnLogout = new Button();
+            this.btnLogout.BackColor = Color.White;
+            this.btnLogout.Cursor = Cursors.Hand;
+            this.btnLogout.FlatStyle = FlatStyle.Flat;
+            this.btnLogout.FlatAppearance.BorderColor = Color.FromArgb(10, 35, 75);
+            this.btnLogout.FlatAppearance.BorderSize = 2;
+            this.btnLogout.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.btnLogout.ForeColor = Color.FromArgb(10, 35, 75);
+            this.btnLogout.Location = new Point(866, 84);
+            this.btnLogout.Name = "btnLogout";
+            this.btnLogout.Size = new Size(188, 46);
+            this.btnLogout.Text = "Logout";
+            this.Controls.Add(this.btnLogout);
+            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
+            this.btnMyBooking = new Button();
+            this.btnMyBooking.BackColor = Color.White;
+            this.btnMyBooking.Cursor = Cursors.Hand;
+            this.btnMyBooking.FlatStyle = FlatStyle.Flat;
+            this.btnMyBooking.FlatAppearance.BorderColor = Color.FromArgb(10, 35, 75);
+            this.btnMyBooking.FlatAppearance.BorderSize = 2;
+            this.btnMyBooking.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.btnMyBooking.ForeColor = Color.FromArgb(10, 35, 75);
+            this.btnMyBooking.Location = new Point(540, 655);
+            this.btnMyBooking.Name = "btnMyBooking";
+            this.btnMyBooking.Size = new Size(400, 52);
+            this.btnMyBooking.Text = "View My Booking";
+            this.Controls.Add(this.btnMyBooking);
+            this.btnMyBooking.Click += new System.EventHandler(this.btnMyBooking_Click);
+
+            this.AutoScaleDimensions = new SizeF(7F, 15F);
+            this.AutoScaleMode = AutoScaleMode.None;
+            this.BackColor = Color.FromArgb(243, 247, 250);
+            this.ClientSize = new Size(1120, 860);
+            this.Controls.Add(this.pnlHeader);
+            this.pnlHeader.Click += new System.EventHandler(this.pnlHeader_Click);
+            this.Font = new Font("Segoe UI", 12F);
+            this.FormBorderStyle = FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
+            this.Name = "BookingConfirmedForm";
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Text = "Booking Confirmed";
+            this.Load += new System.EventHandler(this.BookingConfirmedForm_Load);
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        #endregion
+
+        private Button btnMyBooking;
+        private Button btnLogout;
+        private Button btnSupportChat;
+        private Button btnBooking;
+        private Button btnHome;
+        private Button btnProfile;
+        private ComboBox cmbRating;
+        private TextBox txtReview;
+        private Button btnReview;
+        private Button btnBack;
+        private Panel pnlHeader;
+        private Label lblHeaderTitle;
+        private Label lblSubtitle;
+        private Label lblConfirmed;
+        private Label lblDetails;
+        private Label lblReview;
+        private Label lblRating;
+    }
+}
